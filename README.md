@@ -17,7 +17,7 @@ Frontend для банков и финтеха: платёжные формы, �
 | [fintech-forms-kit](https://github.com/s-bern-36/fintech-forms-kit) | Многошаговая заявка на кредит: RHF + Zod, маски, автосохранение, a11y | React, TS, Zod, RTL |
 | [transactions-dashboard](https://github.com/s-bern-36/transactions-dashboard) | 100k транзакций без лагов: виртуализация, Web Worker, замеры CWV | React, TS, TanStack |
 | [rtk-query-patterns](https://github.com/s-bern-36/rtk-query-patterns) | Кэш, инвалидация, retry/backoff, refresh token, optimistic updates | RTK Query, MSW |
-| [credit-flow](https://github.com/s-bern-36/credit-flow) | Аннуитет/дифференцированные платежи, точная денежная арифметика | TS, decimal.js |
+| [credit-flow](https://github.com/s-bern-36/credit-flow), [визуал]([https://github.com/s-bern-36/credit-flow](https://s-bern-36.github.io/credit-flow)) | Аннуитет/дифференцированные платежи, точная денежная арифметика | TS, decimal.js |
 | [frontend-security-checklist](https://github.com/s-bern-36/frontend-security-checklist) | OWASP Top 10 глазами фронтендера: XSS/CSRF, токены, CSP, ПДн | Markdown, демо |
 | [frontend-ci-template](https://github.com/s-bern-36/frontend-ci-template) | Vite + Docker + CI: lint, typecheck, coverage gate 85%, Lighthouse | Vite, GHA, Docker |
 
